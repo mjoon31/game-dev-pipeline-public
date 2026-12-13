@@ -1,6 +1,6 @@
 # 작업 요청서
 
-[담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | [관련 도식](../Diagrams/README.md#diagram-03) | [양식 목록](README.md)
+[담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | [관련 절차](../Diagrams/README.md#diagram-03) | [양식 목록](README.md)
 
 기능을 변경하기 전에 직접 결정한 기준과 Codex가 수정해도 되는 범위를 구분합니다. 인계할 때는 같은 작업 이름과 기준 버전을 사용합니다.
 
@@ -41,6 +41,6 @@
 
 ## 작성 예시
 
-**햄포차의 주문 처리**에서는 왼쪽 손님이 화면에 절반 이상 보이도록 배치하고, 주문 수락 범위는 통로 쪽으로만 넓히도록 요청했습니다. 좌우 폭은 유지 조건으로, 투영 위치와 주문 판정은 별도 검사 항목으로 적습니다. 직접 플레이했을 때의 조작감은 후속 검수에 남깁니다.
+**시작 역할 선택 예시** — 게임을 시작할 때 역할을 선택하고 각 역할로 마지막 전투까지 진행할 수 있는지 확인합니다. 플레이 중 역할 변경은 이번 요청에서 제외합니다.
 
-[손님 배치와 주문 수락 범위 조정](../CaseStudies/01_Orders.md) | [저장소 목차](../README.md)
+[기획과 구현 범위 교차 검토](../CaseStudies/06_Cross_Review.md) | [저장소 목차](../README.md)

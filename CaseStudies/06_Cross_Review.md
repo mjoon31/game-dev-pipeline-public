@@ -6,7 +6,7 @@
 
 ![기획과 구현 범위 교차 검토 — 시작 시 역할 선택과 진행 중 역할 변경을 별도 기능으로 구분했습니다.](../Diagrams/04_Roles.png)
 
-[도식 04 설명](../Diagrams/README.md#diagram-04) | [PNG](../Diagrams/04_Roles.png) | [SVG](../Diagrams/04_Roles.svg) | [Mermaid](../Diagrams/04_Roles.mmd)
+[교차 검토 설명](../Diagrams/README.md#diagram-04) | [PNG](../Diagrams/04_Roles.png) | [SVG](../Diagrams/04_Roles.svg) | [Mermaid](../Diagrams/04_Roles.mmd)
 
 [관련 양식 및 작성 예시 | 기능 검수 체크리스트](../Templates/Review_Checklist.md)
 

@@ -1,6 +1,6 @@
 # 팀 개발 확장과 지속 관리 계획
 
-[프로젝트 확장 계획](08_Future_Roadmap.md) | [팀 확장 도식](../Diagrams/README.md#diagram-10) | [문서 목차](../Wiki/Home.md)
+[프로젝트 확장 계획](08_Future_Roadmap.md) | [팀 확장 절차](../Diagrams/README.md#diagram-10) | [문서 목차](../Wiki/Home.md)
 
 작업을 다른 사람이 이어받았을 때 같은 조건으로 문제를 재현하고, 어떤 결과까지 확인했는지 판단할 수 있도록 팀 개발 절차를 설계했습니다.
 

@@ -6,18 +6,23 @@
 
 <p align="center"><kbd>Windows</kbd> <kbd>Unity 2022.3.62f3</kbd> <kbd>C#</kbd> <kbd>OpenAI Codex</kbd></p>
 
-<p align="center"><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/">포트폴리오 상세 페이지</a> | <a href="Docs/06_Validation.md">검증 기록</a> | <a href="https://github.com/mjoon31/ham-pocha">햄포차</a></p>
+<p align="center"><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/">포트폴리오 상세 페이지</a> | <a href="Docs/06_Validation.md">검증 기록</a> | <a href="Docs/05_Unity_Editor_Tools.md">공용 에디터 도구</a></p>
 
 <p><br></p>
 
-[게임 제작 파이프라인 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/)에서 소개한 기능의 **적용 사례와 검증 결과**를 정리한 저장소입니다.<br>
-게임 리뷰를 기획에 연결하는 과정부터 Codex와 나눈 작업, Unity에서 직접 확인한 범위, 재사용할 수 있도록 분리한 공용 도구까지 살펴볼 수 있습니다.
+[게임 제작 파이프라인 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/)에서 소개한 Unity 게임 제작 과정과 AI 협업 사례를 정리한 저장소입니다.
+
+**[이 게임을 본 제작으로 이어갈 만한가?](Docs/02_Game_Development_Workflow.md)**<br>
+게임 리뷰에서 찾은 재미를 대표 한 판으로 구현합니다. 플레이어가 다음 판에서 어떤 선택을 바꾸는지, 그 재미를 계획한 분량까지 이어갈 수 있는지 살펴보고 제작 여부를 결정합니다.
+
+**[AI가 요청한 기능을 실제로 구현했는가?](Docs/03_AI_Collaboration.md)**<br>
+작업 전에 기대한 동작과 유지할 기능을 정합니다. 주요 기능은 구현에 참여하지 않은 QA 담당자가 원래 요청과 실행 결과를 대조하고, 저장이나 보상처럼 진행에 영향을 주는 기능은 별도로 재현합니다.
 
 <p><br></p>
 
-[모바일에서 개발 기록과 사례를 목록으로 보기](Wiki/Home.md)
+[GitHub Wiki 전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents) | [저장소에서 사례별로 보기](Wiki/Home.md)
 
-[전체 도식 10종](Diagrams/README.md) | [작업 요청서](Templates/Task_Request.md) | [작업 인계서](Templates/Task_Handoff.md) | [검수 체크리스트](Templates/Review_Checklist.md) | [테스트 보고서](Templates/Test_Report.md)
+[구성과 절차 한눈에 보기](Diagrams/README.md) | [작업 요청서](Templates/Task_Request.md) | [작업 인계서](Templates/Task_Handoff.md) | [검수 체크리스트](Templates/Review_Checklist.md) | [테스트 보고서](Templates/Test_Report.md)
 
 <p><br></p>
 
@@ -25,7 +30,7 @@
 
 <p><br></p>
 
-캐릭터는 설정화와 3D 모델을 기준으로 검토합니다. UI, 시각 효과, 배경음악과 효과음은 별도 공용 라이브러리에서 관리하도록 [제작과 검수 절차](Docs/02_Game_Development_Workflow.md#game-assets)를 정하고 [관련 스킬](Docs/03_AI_Collaboration.md#asset-skills)을 설치했습니다.
+캐릭터는 작품의 기획 의도에 따라 설정화, 모델, 실제 플레이 화면에서 필요한 기준을 골라 검토합니다. UI, 시각 효과, 배경음악과 효과음은 별도 공용 라이브러리에서 관리하도록 [제작과 검수 절차](Docs/02_Game_Development_Workflow.md#game-assets)를 정하고 [관련 스킬](Docs/03_AI_Collaboration.md#asset-skills)을 설치했습니다.
 
 <p><br></p>
 
@@ -48,27 +53,27 @@
 <tbody><tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#overview">01 프로젝트 개요</a></td>
 <td nowrap>작업을 맡기고 이어받을 때 정한 기준,<br>새 작품에서 재사용하는 범위</td>
-<td nowrap><a href="Docs/01_Overview.md">파이프라인 구성</a><br><a href="Diagrams/README.md#diagram-01">도식 01</a></td>
+<td nowrap><a href="Docs/01_Overview.md">파이프라인 구성</a><br><a href="Diagrams/README.md#diagram-01">전체 구성</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow">02 제작 과정</a></td>
 <td nowrap>리뷰와 기획, 캐릭터 제작,<br>대표 한 판의 구현과 테스트</td>
-<td nowrap><a href="Docs/02_Game_Development_Workflow.md">제작 단계</a><br><a href="CaseStudies/05_Prototype.md">공용 PoC 실행 결과</a><br><a href="Diagrams/README.md#diagram-02">도식 02</a></td>
+<td nowrap><a href="Docs/02_Game_Development_Workflow.md">제작 단계</a><br><a href="CaseStudies/05_Prototype.md">공용 PoC 실행 결과</a><br><a href="Diagrams/README.md#diagram-02">제작 절차</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions">03 담당 작업</a></td>
 <td nowrap>직접 결정한 범위와 Codex에 맡긴<br>기획, 개발, QA 검토</td>
-<td nowrap><a href="Docs/03_AI_Collaboration.md">프로젝트별 스킬</a><br><a href="CaseStudies/06_Cross_Review.md">교차 검토 사례</a><br><a href="Diagrams/README.md#diagram-04">도식 04</a></td>
+<td nowrap><a href="Docs/03_AI_Collaboration.md">프로젝트별 스킬</a><br><a href="CaseStudies/06_Cross_Review.md">교차 검토 사례</a><br><a href="Diagrams/README.md#diagram-04">교차 검토</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#systems">04 핵심 시스템</a></td>
 <td nowrap>프로젝트 연동, AI 작업 배정,<br>검증과 인계, 공용 도구 관리</td>
-<td nowrap><a href="Docs/04_Automation.md">Git 자동화</a><br><a href="Docs/05_Unity_Editor_Tools.md">공용 도구</a><br><a href="Docs/07_Project_Management.md">작업 인계</a><br><a href="Diagrams/README.md#diagram-07">도식 07</a></td>
+<td nowrap><a href="Docs/04_Automation.md">Git 자동화</a><br><a href="Docs/05_Unity_Editor_Tools.md">공용 도구</a><br><a href="Docs/07_Project_Management.md">작업 인계</a><br><a href="Diagrams/README.md#diagram-07">중복 처리</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving">05 개발과 문제 해결</a></td>
-<td nowrap>기획 변경, 중복 배치,<br>작업 중단에 대한 시험 조건과 결과</td>
-<td nowrap><a href="Docs/06_Validation.md">검증 기록</a><br><a href="CaseStudies/07_Resume.md">작업 복원</a><br><a href="Docs/08_Future_Roadmap.md">팀 확장 계획</a><br><a href="Diagrams/README.md#diagram-05">도식 05</a></td>
+<td nowrap>중복 배치와<br>작업 중단에 대한 시험 조건과 결과</td>
+<td nowrap><a href="Docs/06_Validation.md">검증 기록</a><br><a href="CaseStudies/07_Resume.md">작업 복원</a><br><a href="Docs/08_Future_Roadmap.md">팀 확장 계획</a><br><a href="Diagrams/README.md#diagram-05">작업 복원</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#resources">06 교육 및 자료</a></td>
@@ -83,78 +88,38 @@
 
 <p><br></p>
 
-## 주요 검증 사례
+## [파이프라인 검증 결과](Docs/06_Validation.md)
+
+기획을 시험하고 구현 범위를 검토한 뒤 다음 작업으로 넘기는 과정과 프로젝트 간 재사용을 확인했습니다.
 
 <p><br></p>
 
 <table width="100%">
-<thead>
-<tr>
-<th width="335">검증 항목</th>
-<th width="547">확인한 결과</th>
-<th width="398">시험 조건과 근거</th>
-</tr>
-</thead>
-<tbody><tr>
-<td nowrap>기획 변경 후<br>이전 결과 처리</td>
-<td nowrap>기획 재검토 시 구현과 검증이<br>함께 대기로 전환되고<br>이전 결과는 이력에 보존</td>
-<td nowrap><a href="Docs/07_Project_Management.md">선행 조건 변경 시험</a></td>
-</tr>
-<tr>
-<td nowrap>씬 배치 도구 재실행</td>
-<td nowrap>첫 실행에서 프리팹 1개 배치,<br>재실행 시 추가 0개.<br>씬을 다시 열어도<br>조정한 위치와 참조 유지</td>
-<td nowrap><a href="Docs/05_Unity_Editor_Tools.md">배포본과 개발본 비교</a></td>
-</tr>
-<tr>
-<td nowrap>대화 중단 후 작업 복원</td>
-<td nowrap>남은 QA를 확인하고<br>시험 결과를 기록한 뒤<br>인계가 착수 가능 상태로 전환</td>
-<td nowrap><a href="CaseStudies/07_Resume.md">복원 전후 상태 비교</a></td>
-</tr>
+<thead><tr><th width="335">항목</th><th width="547">확인한 내용</th><th width="398">근거 자료</th></tr></thead>
+<tbody><tr><td nowrap>기획과 PoC</td><td>시작 역할별 완주와 저장 복원 확인. 제작 여부는 직접 플레이 평가 후 결정</td><td><a href="CaseStudies/05_Prototype.md">공용 PoC 실행 기록</a></td></tr>
+<tr><td nowrap>독립 QA</td><td>시작 역할 선택과 진행 중 변경을 구분해 완료 범위 확정. 기존 기록을 대조한 사례</td><td><a href="CaseStudies/06_Cross_Review.md">교차 검토 기록</a></td></tr>
+<tr><td nowrap>작업 복원</td><td>이전 대화 없이 남은 QA를 마치고 인계 진행</td><td><a href="CaseStudies/07_Resume.md">복원 전후 상태 비교</a></td></tr>
+<tr><td nowrap>공용 도구 재사용</td><td>새 Unity 프로젝트에서 1.0.0 배치와 1.1.0 설치 및 재설치 확인</td><td><a href="Docs/06_Validation.md">버전별 시험 범위</a></td></tr>
+<tr><td nowrap>스킬 관리</td><td>개발 프로젝트 8개의 설치 52건이 관리 원본과 일치</td><td><a href="Docs/06_Validation.md">스킬 집계 기준</a></td></tr>
 </tbody></table>
 
 <p><br></p>
 
-위 세 사례는 내부 시험 기록을 요약한 자료입니다. 기획 변경 사례는 격리 시험을 게임 제작 단계로 재구성했습니다. 회사와 팀의 협업 방식은 가상 자료로 확인한 범위와 향후 적용 계획을 구분했습니다.
+## [공용 에디터 도구 개발 사례](Docs/05_Unity_Editor_Tools.md)
 
-<p><br></p>
-
-## 햄포차에 적용한 사례
+햄포차는 파이프라인 구축 전에 개발했습니다. 당시 Unity 에디터에서 반복 작업을 줄이기 위해 만든 기능을 다른 작품에서도 사용할 수 있도록 공용 도구로 분리했습니다.
 
 <p><br></p>
 
 <table width="100%">
-<thead>
-<tr>
-<th width="335">작업</th>
-<th width="547">이 저장소의 사례</th>
-<th width="398">햄포차 공개 자료</th>
-</tr>
-</thead>
-<tbody><tr>
-<td nowrap>작업 분담</td>
-<td nowrap><a href="CaseStudies/01_Orders.md">손님 배치와 주문 수락 범위 조정</a></td>
-<td nowrap><a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Workflow">AI 작업 분담과 검수</a></td>
-</tr>
-<tr>
-<td nowrap>GitHub Actions</td>
-<td nowrap><a href="CaseStudies/02_Public_Sync.md">승인 파일 31개 비교</a></td>
-<td nowrap><a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Automation">공개 동기화 과정</a></td>
-</tr>
-<tr>
-<td nowrap>Unity 에디터</td>
-<td nowrap><a href="CaseStudies/03_Grid.md">격자 규칙 일괄 등록과 Undo</a></td>
-<td nowrap><a href="https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools">에디터 도구</a><br><a href="https://github.com/mjoon31/ham-pocha/blob/main/Docs/Test/Logs/2026-11-21_grid-registration.md">격자 등록 시험 기록</a></td>
-</tr>
-<tr>
-<td nowrap>Android 업데이트</td>
-<td nowrap><a href="CaseStudies/04_Android.md">포차 실내 끼임 수정과 실기기 검수</a></td>
-<td nowrap><a href="https://github.com/mjoon31/ham-pocha/blob/main/Docs/Test/Android_Test_Plan.md">기존 Android 테스트 계획</a></td>
-</tr>
+<thead><tr><th width="365">공용 도구</th><th width="915">줄인 반복 작업</th></tr></thead>
+<tbody>
+<tr><td><a href="Docs/05_Unity_Editor_Tools.md#camera-preview">카메라 프리뷰</a></td><td>애니메이션 씬에서 같은 동작을 근접, 측면, 게임 시점으로 확인합니다.</td></tr>
+<tr><td><a href="Docs/05_Unity_Editor_Tools.md#shadow">소품 그림자</a></td><td>소품의 형태와 방향에 맞게 그림자를 굽고 수정한 대상만 다시 처리합니다.</td></tr>
+<tr><td><a href="Docs/05_Unity_Editor_Tools.md#toon">색상과 카툰화<br>일관성 적용</a></td><td>작품의 표현 방향에 맞춰 색상과 재질을 조정합니다. 카툰 표현을 선택한 경우에는 명암이나 외곽선도 비교합니다.</td></tr>
+<tr><td><a href="Docs/05_Unity_Editor_Tools.md#fade">카메라 페이드</a></td><td>카메라와 캐릭터 사이를 가리는 소품을 등록해 가려질 때만 소품이 흐려지도록 설정합니다.</td></tr>
+<tr><td><a href="Docs/05_Unity_Editor_Tools.md#grid">격자 배치</a></td><td>프리팹의 점유 칸과 바닥 기준점을 지정하고 격자에 맞춰 배치하거나 이동하고 회전합니다.</td></tr>
 </tbody></table>
-
-<p><br></p>
-
-Android 테스트 계획은 검수 항목을 설명하는 참고 자료입니다. 업데이트 당시 직접 확인한 결과는 해당 사례에 따로 기록했습니다.
 
 <p><br></p>
 
