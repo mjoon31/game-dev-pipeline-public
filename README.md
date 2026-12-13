@@ -8,7 +8,8 @@
 
 <p align="center"><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/">포트폴리오 상세 페이지</a> | <a href="Docs/06_Validation.md">검증 기록</a> | <a href="https://github.com/mjoon31/ham-pocha">햄포차</a></p>
 
-[게임 제작 파이프라인 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/)에서 소개한 기능의 **적용 사례와 검증 결과**를 정리한 저장소입니다. 게임 리뷰를 기획에 연결하는 과정부터 Codex와 나눈 작업, Unity에서 직접 확인한 범위, 다른 게임에서도 사용할 수 있도록 분리한 공용 도구까지 살펴볼 수 있습니다.
+[게임 제작 파이프라인 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/)에서 소개한 기능의 **적용 사례와 검증 결과**를 정리한 저장소입니다.  
+게임 리뷰를 기획에 연결하는 과정부터 Codex와 나눈 작업, Unity에서 직접 확인한 범위, 다른 게임에서도 사용할 수 있도록 분리한 공용 도구까지 살펴볼 수 있습니다.
 
 [전체 도식 10종](Diagrams/README.md) | [작업 요청서](Templates/Task_Request.md) | [작업 인계서](Templates/Task_Handoff.md) | [검수 체크리스트](Templates/Review_Checklist.md) | [테스트 보고서](Templates/Test_Report.md)
 
