@@ -1,0 +1,30 @@
+%% Codex 작업 요청과 검수
+%% 햄포차 사례 / 해당 회차에서 플레이 모드와 Android 실기기 조작감은 확인하지 않았습니다.
+flowchart TD
+    A["개발자 요청<br/>왼쪽 손님 절반 이상 표시"]
+    B["수정 범위<br/>배치와 판정을 분리"]
+    C["유지 조건<br/>주문 수락 좌우 폭 유지"]
+    D["화면 배치<br/>정차 지점과 간격 조정"]
+    E["Codex 구현<br/>두 작업을 나눠 반영"]
+    F["주문 수락<br/>통로 방향으로만 확장"]
+    G["화면 검사<br/>카메라 투영 위치 확인"]
+    H["검사 결과<br/>컴파일과 두 검사 통과"]
+    I["거리 검사<br/>범위 안팎의 판정 확인"]
+    A --> B
+    C --> B
+    B --> E
+    E --> D
+    E --> F
+    D --> G
+    F --> I
+    G --> H
+    I --> H
+    style A fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style B fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style C fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style D fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style E fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style F fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style G fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style H fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style I fill:#D9F6EF,stroke:#88D3C3,color:#056256

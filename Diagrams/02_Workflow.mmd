@@ -1,0 +1,30 @@
+%% 리뷰에서 첫 콘텐츠까지
+%% 제작 절차 / 가상 예시로 시간 표시만 바꿔 경로 선택을 비교합니다. 실제 시험 결과와 구분합니다.
+flowchart TD
+    A["플레이 기록<br/>어떤 선택을 했는가"]
+    B["검증 질문<br/>무엇이 달라질까"]
+    C["대표 한 판<br/>Unity 씬에서 실행"]
+    D["보류<br/>사유와 재검토 조건 기록"]
+    E["직접 플레이<br/>선택과 이유를 관찰"]
+    F["수정<br/>달라진 조건만 재시험"]
+    G["작품별 구현<br/>첫 콘텐츠 제작"]
+    H["상세 기획<br/>채택한 규칙과 예외"]
+    I["테스트 기준<br/>입력과 기대 결과"]
+    A --> B
+    B --> C
+    C --> E
+    E --> D
+    E --> F
+    F --> C
+    E --> H
+    H --> G
+    H --> I
+    style A fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style B fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style C fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style D fill:#F1EBFF,stroke:#CEBDEE,color:#60428F
+    style E fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style F fill:#F1EBFF,stroke:#CEBDEE,color:#60428F
+    style G fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style H fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style I fill:#FFFFFF,stroke:#BCD2DE,color:#16394D

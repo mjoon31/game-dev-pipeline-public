@@ -1,0 +1,26 @@
+%% 승인한 파일만 공개 동기화
+%% 햄포차 사례 / 햄포차 개발 브랜치의 기록입니다. 이 자료 저장소에서 공개 동기화를 실행한 결과는 아닙니다.
+flowchart TD
+    A["원본 변경<br/>작업 단위와 메시지 유지"]
+    B["공개 범위 확인<br/>파일별 승인 대조"]
+    C["제외<br/>내부 자동화만 바뀐 작업"]
+    D["승인한 변경<br/>공개할 내용만 준비"]
+    E["실행 실패<br/>초기 권한 보완"]
+    F["재실행<br/>공개 개발 브랜치 반영"]
+    H["결과 대조<br/>승인한 31개 모두 일치"]
+    I["파일 비교<br/>가림 처리한 원본과 대조"]
+    A --> B
+    B --> C
+    B --> D
+    D --> E
+    E --> F
+    F --> I
+    I --> H
+    style A fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style B fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style C fill:#F1EBFF,stroke:#CEBDEE,color:#60428F
+    style D fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style E fill:#F1EBFF,stroke:#CEBDEE,color:#60428F
+    style F fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style H fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style I fill:#FFFFFF,stroke:#BCD2DE,color:#16394D

@@ -1,0 +1,28 @@
+%% 공용 도구의 중복 처리 검사
+%% 서로 다른 두 시험 / 씬 배치는 공용 도구 배포본과 개발본, 격자 등록은 햄포차의 격리된 Edit Mode에서 시험했습니다.
+flowchart TD
+    A["씬 초기 구성<br/>같은 씬과 부모 아래 확인"]
+    B["첫 배치<br/>빠진 프리팹 1개 추가"]
+    C["재실행<br/>추가 배치 0개"]
+    D["격자 등록<br/>점유 칸과 바닥 기준점 제안"]
+    E["방향 확인<br/>집 입구 미지정 시 보류"]
+    F["규칙 저장<br/>유효한 새 규칙 3개"]
+    G["기존 규칙 유지<br/>이번 등록분만 취소"]
+    H["Undo 한 번<br/>새 규칙 3개 제거"]
+    I["같은 요청 재실행<br/>추가 규칙 0개"]
+    A --> B
+    B --> C
+    D --> E
+    E --> F
+    F --> I
+    I --> H
+    H --> G
+    style A fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style B fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style C fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style D fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style E fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style F fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style G fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style H fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style I fill:#D9F6EF,stroke:#88D3C3,color:#056256

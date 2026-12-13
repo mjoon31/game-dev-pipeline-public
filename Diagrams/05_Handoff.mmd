@@ -1,0 +1,28 @@
+%% 기획 변경과 중단 작업 복원
+%% 격리 시험 재구성 / 기획 재검토와 중단 복원은 별도 사례입니다. 인계 준비와 실제 완료를 구분합니다.
+flowchart TD
+    A["기획 재검토<br/>기존 규칙을 다시 열기"]
+    B["구현 대기<br/>선행 조건 변경"]
+    C["검증 대기<br/>이전 결과는 이력에 보존"]
+    D["새 대화에서 복원<br/>마지막 기록과 파일 대조"]
+    E["QA 미완료<br/>남은 시험 확인"]
+    F["인계 대기<br/>완료 근거 필요"]
+    G["시험 재개<br/>누락된 조건 검사"]
+    H["시험 완료<br/>결과와 근거 기록"]
+    I["인계 준비<br/>내용 검토 후 별도 완료"]
+    A --> B
+    B --> C
+    D --> E
+    E --> F
+    E --> G
+    G --> H
+    H --> I
+    style A fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style B fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style C fill:#F1EBFF,stroke:#CEBDEE,color:#60428F
+    style D fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style E fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style F fill:#F1EBFF,stroke:#CEBDEE,color:#60428F
+    style G fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style H fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style I fill:#D9F6EF,stroke:#88D3C3,color:#056256

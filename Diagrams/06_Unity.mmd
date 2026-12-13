@@ -1,0 +1,29 @@
+%% Unity 자동 검사와 직접 검수
+%% Windows 실행 기록 / 네 단계는 통과했습니다. 경고가 있었고 당시 소스 커밋과 직접 플레이 평가는 미확인입니다.
+flowchart TD
+    A["01 에셋 검사<br/>씬과 프리팹 점검"]
+    B["02 플레이 모드<br/>진행과 저장 복원"]
+    C["03 빌드<br/>Windows 빌드 생성"]
+    D["목록 복귀<br/>두 작품 모두 확인"]
+    E["재시작<br/>두 작품 모두 확인"]
+    F["04 실행<br/>작품 선택과 진입"]
+    G["직접 플레이<br/>별도 평가 필요"]
+    H["관찰<br/>선택 이유와 조작감"]
+    I["개발자 결정<br/>유지하거나 다시 시험"]
+    A --> B
+    B --> C
+    C --> F
+    F --> E
+    E --> D
+    D --> G
+    G --> H
+    H --> I
+    style A fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style B fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style C fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style D fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style E fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style F fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style G fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style H fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style I fill:#FFFFFF,stroke:#BCD2DE,color:#16394D

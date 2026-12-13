@@ -1,0 +1,36 @@
+%% 개발 환경별 역할과 권한
+%% 개인 적용과 가상 시험 / 회사와 팀은 입력 조건과 기록 분리만 시험했습니다. 실제 조직 도입이나 권한 강제는 미검증입니다.
+flowchart TD
+    A["개인 프로젝트<br/>실제 운영"]
+    B["회사 1인 개발<br/>가상 업무로 시험"]
+    C["팀 개발<br/>가상 업무로 시험"]
+    D["개발 범위 지정<br/>직접 구현할 기능 선택"]
+    E["사내 기준 확인<br/>허용한 도구와 자료"]
+    F["담당 업무 확인<br/>이슈와 수정 범위 합의"]
+    G["직접 개발형<br/>AI는 검토와 시험 제안"]
+    H["적용 후보<br/>기능 한 건의 결과 대조"]
+    I["적용 후보<br/>공용 변경의 리뷰와 승인"]
+    J["개발자 판단<br/>코드와 플레이 직접 확인"]
+    K["담당자 판단<br/>사내 승인 절차 적용"]
+    L["팀 판단<br/>리뷰 후 통합 결정"]
+    A --> D
+    D --> G
+    G --> J
+    B --> E
+    E --> H
+    H --> K
+    C --> F
+    F --> I
+    I --> L
+    style A fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style B fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style C fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style D fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style E fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style F fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style G fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style H fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style I fill:#FFFFFF,stroke:#BCD2DE,color:#16394D
+    style J fill:#D9F6EF,stroke:#88D3C3,color:#056256
+    style K fill:#FFF0D6,stroke:#ECC184,color:#884209
+    style L fill:#FFF0D6,stroke:#ECC184,color:#884209
