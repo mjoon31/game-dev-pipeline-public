@@ -6,18 +6,26 @@
 
 PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작업 순서를 수정할 때 사용할 수 있습니다. Mermaid의 배치는 렌더링 환경에 따라 달라집니다.
 
-| 번호 | 도식 | 근거 범위 | 관련 문서 |
-|---|---|---|
-| 01 | [게임 제작 파이프라인](#diagram-01) | 운영 구조 | [파이프라인 구성과 사용 방법](../Docs/01_Overview.md) |
-| 02 | [리뷰에서 첫 콘텐츠까지](#diagram-02) | 제작 절차 | [게임 리뷰에서 작품별 Unity 프로젝트까지](../Docs/02_Game_Development_Workflow.md) |
-| 03 | [Codex 작업 요청과 검수](#diagram-03) | 햄포차 사례 | [Codex 활용과 역할 분담](../Docs/03_AI_Collaboration.md) |
-| 04 | [기획과 구현 범위 교차 검토](#diagram-04) | 검토 사례 | [Codex 활용과 역할 분담](../Docs/03_AI_Collaboration.md) |
-| 05 | [기획 변경과 중단 작업 복원](#diagram-05) | 격리 시험 재구성 | [검증과 작업 인계](../Docs/07_Project_Management.md) |
-| 06 | [Unity 자동 검사와 직접 검수](#diagram-06) | Windows 실행 기록 | [환경별 검증 결과](../Docs/06_Validation.md) |
-| 07 | [공용 도구의 중복 처리 검사](#diagram-07) | 서로 다른 두 시험 | [공용 Unity 에디터 도구](../Docs/05_Unity_Editor_Tools.md) |
-| 08 | [승인한 파일만 공개 동기화](#diagram-08) | 햄포차 사례 | [반복 작업과 Git 자동화](../Docs/04_Automation.md) |
-| 09 | [개발 환경별 역할과 권한](#diagram-09) | 개인 적용과 가상 시험 | [프로젝트 확장 계획](../Docs/08_Future_Roadmap.md) |
-| 10 | [팀 프로젝트 확장 계획](#diagram-10) | 향후 계획 | [프로젝트 확장 계획](../Docs/08_Future_Roadmap.md) |
+- **01 [게임 제작 파이프라인](#diagram-01)**
+  - 운영 구조 — [파이프라인 구성과 사용 방법](../Docs/01_Overview.md)
+- **02 [리뷰에서 첫 콘텐츠까지](#diagram-02)**
+  - 제작 절차 — [게임 리뷰에서 작품별 Unity 프로젝트까지](../Docs/02_Game_Development_Workflow.md)
+- **03 [Codex 작업 요청과 검수](#diagram-03)**
+  - 햄포차 사례 — [Codex 활용과 역할 분담](../Docs/03_AI_Collaboration.md)
+- **04 [기획과 구현 범위 교차 검토](#diagram-04)**
+  - 검토 사례 — [Codex 활용과 역할 분담](../Docs/03_AI_Collaboration.md)
+- **05 [기획 변경과 중단 작업 복원](#diagram-05)**
+  - 격리 시험 재구성 — [검증과 작업 인계](../Docs/07_Project_Management.md)
+- **06 [Unity 자동 검사와 직접 검수](#diagram-06)**
+  - Windows 실행 기록 — [환경별 검증 결과](../Docs/06_Validation.md)
+- **07 [공용 도구의 중복 처리 검사](#diagram-07)**
+  - 서로 다른 두 시험 — [공용 Unity 에디터 도구](../Docs/05_Unity_Editor_Tools.md)
+- **08 [승인한 파일만 공개 동기화](#diagram-08)**
+  - 햄포차 사례 — [반복 작업과 Git 자동화](../Docs/04_Automation.md)
+- **09 [개발 환경별 역할과 권한](#diagram-09)**
+  - 개인 적용과 가상 시험 — [프로젝트 확장 계획](../Docs/08_Future_Roadmap.md)
+- **10 [팀 프로젝트 확장 계획](#diagram-10)**
+  - 향후 계획 — [프로젝트 확장 계획](../Docs/08_Future_Roadmap.md)
 
 <a id="diagram-01"></a>
 
@@ -28,6 +36,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 ![게임 제작 파이프라인 — 리뷰에서 시작한 기획을 작품별 개발과 공용 도구에 연결합니다.](01_Pipeline.png)
 
 개발자가 목표와 권한을 정하고 필요할 때 기획, 구현, QA 검토를 나눕니다.
+
+도식의 캐릭터 제작과 별도로 [UI, 시각 효과와 오디오](../Docs/02_Game_Development_Workflow.md#game-assets)를 관리합니다. 작품에 사용할 버전을 정하기 전에 화면과 소리를 함께 비교하는 절차입니다.
 
 [파이프라인 구성과 사용 방법](../Docs/01_Overview.md) | [공용 프로토타입 실행과 저장 복원](../CaseStudies/05_Prototype.md)
 

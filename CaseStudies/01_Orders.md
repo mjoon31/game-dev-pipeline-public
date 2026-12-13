@@ -24,4 +24,4 @@ C# 컴파일, 화면에 투영된 손님 위치, 주문 수락 범위 안팎의 
 
 ---
 
-[개발 사례 전체 보기](../README.md) | 다음 사례 [승인 파일 공개 동기화](../CaseStudies/02_Public_Sync.md)
+[개발 사례 전체 보기](../Wiki/Home.md) | 다음 사례 [승인 파일 공개 동기화](../CaseStudies/02_Public_Sync.md)

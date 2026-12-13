@@ -22,4 +22,4 @@
 
 ---
 
-[개발 사례 전체 보기](../README.md) | 다음 사례 [프리팹 격자 일괄 등록](../CaseStudies/03_Grid.md)
+[개발 사례 전체 보기](../Wiki/Home.md) | 다음 사례 [프리팹 격자 일괄 등록](../CaseStudies/03_Grid.md)
