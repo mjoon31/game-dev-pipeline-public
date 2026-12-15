@@ -13,10 +13,13 @@
 [게임 제작 파이프라인 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/)에서 소개한 Unity 게임 제작 과정과 AI 협업 사례를 정리한 저장소입니다.
 
 **[이 게임을 본 제작으로 이어갈 만한가?](Docs/02_Game_Development_Workflow.md)**<br>
-게임 리뷰에서 찾은 재미를 대표 한 판으로 구현합니다. 플레이어가 다음 판에서 어떤 선택을 바꾸는지, 그 재미를 계획한 분량까지 이어갈 수 있는지 살펴보고 제작 여부를 결정합니다.
+게임 리뷰에서 찾은 재미를 바탕으로 Unity에서 핵심 플레이를 구현합니다. 플레이어가 다시 도전할 때 어떤 선택을 바꾸는지 관찰하고, 계획한 분량까지 재미를 이어갈 수 있을지 판단합니다.
 
-**[AI가 요청한 기능을 실제로 구현했는가?](Docs/03_AI_Collaboration.md)**<br>
-작업 전에 기대한 동작과 유지할 기능을 정합니다. 주요 기능은 구현에 참여하지 않은 QA 담당자가 원래 요청과 실행 결과를 대조하고, 저장이나 보상처럼 진행에 영향을 주는 기능은 별도로 재현합니다.
+**[Codex가 요청한 범위만 수정했는가?](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression)**<br>
+공용 코드와 에셋을 함께 쓰는 기능을 찾고, 수정할 파일과 오브젝트, 속성을 지정합니다. 허용 범위를 벗어난 변경이 있으면 다음 작업으로 넘기지 않습니다.
+
+**[요청한 기능과 기존 동작을 어떻게 검증하는가?](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration)**<br>
+구현에 참여하지 않은 QA 담당자가 별도 대화에서 요청 사항과 실행 기록을 대조합니다. 수정 전후의 화면과 동작을 비교하고, 저장이나 보상처럼 오류의 영향이 큰 기능은 격리된 환경에서 다시 시험합니다.
 
 <p><br></p>
 
@@ -26,7 +29,7 @@
 
 <p><br></p>
 
-[![리뷰와 기획에서 Unity 제작과 검증까지 이어지는 전체 구조](Diagrams/01_Pipeline.png)](Diagrams/README.md#diagram-01)
+[![리뷰와 기획에서 Unity 제작과 검증까지 이어지는 전체 구조](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.png)](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-01)
 
 <p><br></p>
 
@@ -53,17 +56,17 @@
 <tbody><tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#overview">01 프로젝트 개요</a></td>
 <td nowrap>작업을 맡기고 이어받을 때 정한 기준,<br>새 작품에서 재사용하는 범위</td>
-<td nowrap><a href="Docs/01_Overview.md">파이프라인 구성</a><br><a href="Diagrams/README.md#diagram-01">전체 구성</a></td>
+<td nowrap><a href="Docs/01_Overview.md">파이프라인 구성</a><br><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-01">전체 구성</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow">02 제작 과정</a></td>
-<td nowrap>리뷰와 기획, 캐릭터 제작,<br>대표 한 판의 구현과 테스트</td>
-<td nowrap><a href="Docs/02_Game_Development_Workflow.md">제작 단계</a><br><a href="CaseStudies/05_Prototype.md">공용 PoC 실행 결과</a><br><a href="Diagrams/README.md#diagram-02">제작 절차</a></td>
+<td nowrap>리뷰와 기획, 캐릭터 제작,<br>대표 플레이 구간 구현과 테스트</td>
+<td nowrap><a href="Docs/02_Game_Development_Workflow.md">제작 단계</a><br><a href="CaseStudies/05_Prototype.md">공용 PoC 실행 결과</a><br><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02">제작 절차</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions">03 담당 작업</a></td>
-<td nowrap>직접 결정한 범위와 Codex에 맡긴<br>기획, 개발, QA 검토</td>
-<td nowrap><a href="Docs/03_AI_Collaboration.md">프로젝트별 스킬</a><br><a href="CaseStudies/06_Cross_Review.md">교차 검토 사례</a><br><a href="Diagrams/README.md#diagram-04">교차 검토</a></td>
+<td nowrap>직접 정한 구현 범위와 완료 기준,<br>Codex의 역할 분담과 독립 QA</td>
+<td nowrap><a href="Docs/03_AI_Collaboration.md">프로젝트별 스킬</a><br><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration">독립 QA 절차</a><br><a href="CaseStudies/06_Cross_Review.md">교차 검토 사례</a><br><a href="Diagrams/README.md#diagram-04">교차 검토</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#systems">04 핵심 시스템</a></td>
@@ -72,8 +75,8 @@
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving">05 개발과 문제 해결</a></td>
-<td nowrap>중복 배치와<br>작업 중단에 대한 시험 조건과 결과</td>
-<td nowrap><a href="Docs/06_Validation.md">검증 기록</a><br><a href="CaseStudies/07_Resume.md">작업 복원</a><br><a href="Docs/08_Future_Roadmap.md">팀 확장 계획</a><br><a href="Diagrams/README.md#diagram-05">작업 복원</a></td>
+<td nowrap>중복 배치와 작업 복원,<br>변경 범위 통제와 회귀 검증</td>
+<td nowrap><a href="Docs/06_Validation.md">검증 기록</a><br><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression">변경 통제와 회귀 검증</a><br><a href="CaseStudies/07_Resume.md">작업 복원</a><br><a href="Diagrams/README.md#diagram-05">작업 복원</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#resources">06 교육 및 자료</a></td>
@@ -84,24 +87,29 @@
 
 <p><br></p>
 
-[AI 작업 요청](Diagrams/README.md#diagram-03) | [Unity 검사](Diagrams/README.md#diagram-06) | [공개 동기화](Diagrams/README.md#diagram-08) | [개발 환경별 운영](Diagrams/README.md#diagram-09) | [팀 확장 계획](Diagrams/README.md#diagram-10)
+[AI 작업 요청](Diagrams/README.md#diagram-03) | [Unity 검사](Diagrams/README.md#diagram-06) | [공개 동기화](Diagrams/README.md#diagram-08) | [개발 환경별 운영](Diagrams/README.md#diagram-09) | [팀 협업 시 고려할 점](Docs/08_Future_Roadmap.md)
 
 <p><br></p>
 
 ## [파이프라인 검증 결과](Docs/06_Validation.md)
 
-기획을 시험하고 구현 범위를 검토한 뒤 다음 작업으로 넘기는 과정과 프로젝트 간 재사용을 확인했습니다.
+기획 검증부터 작업 인계와 공용 도구 재사용까지, 직접 실행한 시험과 기존 기록을 검토한 결과를 구분했습니다.
 
 <p><br></p>
 
 <table width="100%">
 <thead><tr><th width="335">항목</th><th width="547">확인한 내용</th><th width="398">근거 자료</th></tr></thead>
 <tbody><tr><td nowrap>기획과 PoC</td><td>시작 역할별 완주와 저장 복원 확인. 제작 여부는 직접 플레이 평가 후 결정</td><td><a href="CaseStudies/05_Prototype.md">공용 PoC 실행 기록</a></td></tr>
-<tr><td nowrap>독립 QA</td><td>시작 역할 선택과 진행 중 변경을 구분해 완료 범위 확정. 기존 기록을 대조한 사례</td><td><a href="CaseStudies/06_Cross_Review.md">교차 검토 기록</a></td></tr>
+<tr><td nowrap>변경 범위 통제</td><td>별도 Unity 시험에서 지정한 그림자만 수정한 경우 통과. 주변 그림자의 누락과 형태 변화는 모두 검출</td><td><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression">변경 범위 검증 사례</a></td></tr>
+<tr><td nowrap>독립 QA</td><td>기획서와 실행 기록을 대조해 시작 역할별 완주를 확인. 진행 중 역할 변경은 후속 제안으로 구분</td><td><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review">기획과 구현 교차 검토</a><br><a href="CaseStudies/06_Cross_Review.md">교차 검토 기록</a></td></tr>
 <tr><td nowrap>작업 복원</td><td>이전 대화 없이 남은 QA를 마치고 인계 진행</td><td><a href="CaseStudies/07_Resume.md">복원 전후 상태 비교</a></td></tr>
 <tr><td nowrap>공용 도구 재사용</td><td>새 Unity 프로젝트에서 1.0.0 배치와 1.1.0 설치 및 재설치 확인</td><td><a href="Docs/06_Validation.md">버전별 시험 범위</a></td></tr>
 <tr><td nowrap>스킬 관리</td><td>개발 프로젝트 8개의 설치 52건이 관리 원본과 일치</td><td><a href="Docs/06_Validation.md">스킬 집계 기준</a></td></tr>
 </tbody></table>
+
+<p><br></p>
+
+이 파이프라인은 개인 개발에 맞춰 구성했습니다. 팀 프로젝트에서는 회사의 개발 기준과 팀의 협업 방식을 우선하고, 작업 인계나 검수에 도움이 될 부분이 있다면 팀원들과 상의해 활용하려 합니다.
 
 <p><br></p>
 
