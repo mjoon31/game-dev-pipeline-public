@@ -18,6 +18,7 @@
 리뷰와 기획, 캐릭터와 공용 에셋 제작 절차, 대표 한 판의 구현과 테스트
 
 - [제작 단계](../Docs/02_Game_Development_Workflow.md)
+- [Unity 본 제작 개발 기준과 아키텍처 선정](../Docs/13_Production_Architecture.md)
 - [프로젝트별 캐릭터 스타일 비교 계획](../Docs/09_Character_Style.md)
 - [UI, 시각 효과, 배경음악과 효과음](../Docs/02_Game_Development_Workflow.md#game-assets)
 - [공용 PoC 실행 결과](../CaseStudies/05_Prototype.md)
@@ -44,6 +45,7 @@
 - [외부 SDK 연동 도구 설계](../Docs/10_SDK_Integration.md)
 - [Unity 클라이언트와 백엔드, DB 협업 설계](../Docs/11_Client_Backend_DB.md)
 - [작업 인계](../Docs/07_Project_Management.md)
+- [기술 결정과 문제 해결 이력 관리](../Docs/14_Decision_Records.md)
 - [07 중복 처리](../Diagrams/README.md#diagram-07)
 - [공개 동기화](../Diagrams/README.md#diagram-08)
 

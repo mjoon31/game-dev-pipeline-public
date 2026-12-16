@@ -6,6 +6,8 @@
 
 <p align="center"><kbd>Windows</kbd> <kbd>Unity 2022.3.62f3</kbd> <kbd>C#</kbd> <kbd>OpenAI Codex</kbd></p>
 
+<p align="center"><strong>개발 기간</strong> 2026.12.12 ~ 2026.12.16</p>
+
 <p align="center"><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/">포트폴리오 상세 페이지</a> | <a href="Docs/06_Validation.md">검증 기록</a> | <a href="Docs/05_Unity_Editor_Tools.md">공용 에디터 도구</a></p>
 
 <p><br></p>
@@ -14,6 +16,9 @@
 
 **[이 게임을 본 제작으로 이어갈 만한가?](Docs/02_Game_Development_Workflow.md)**<br>
 게임 리뷰에서 찾은 재미를 바탕으로 Unity에서 핵심 플레이를 구현합니다. 플레이어가 다시 도전할 때 어떤 선택을 바꾸는지 관찰하고, 계획한 분량까지 재미를 이어갈 수 있을지 판단합니다.
+
+**[본 제작에서 어떤 구조를 선택하고 그 이유를 어떻게 남기는가?](Docs/13_Production_Architecture.md)**<br>
+기능별로 상태를 변경할 곳과 화면에 표시할 곳을 정하고, 대안을 비교해 구조를 선택합니다. 문제가 다시 발생하면 [같은 이슈에 수정 회차와 시험 결과](Docs/14_Decision_Records.md)를 이어 적어 어떤 조건에서 해결됐는지 확인합니다.
 
 **[Codex가 요청한 범위만 수정했는가?](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression)**<br>
 공용 코드와 에셋을 함께 쓰는 기능을 찾고, 수정할 파일과 오브젝트, 속성을 지정합니다. 허용 범위를 벗어난 변경이 있으면 다음 작업으로 넘기지 않습니다.
