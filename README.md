@@ -2,11 +2,11 @@
 
 <h1 align="center">게임 제작 파이프라인 | Game Production Pipeline</h1>
 
-<p align="center"><strong>Unity 게임 제작 과정과 AI 협업, 공용 도구의 적용 사례 및 검증 기록</strong></p>
+<p align="center"><strong>Unity 게임 제작 과정과 AI 협업, 공용 도구와 게임 기능의 적용 사례 및 검증 기록</strong></p>
 
 <p align="center"><kbd>Windows</kbd> <kbd>Unity 2022.3.62f3</kbd> <kbd>C#</kbd> <kbd>OpenAI Codex</kbd></p>
 
-<p align="center"><strong>개발 기간</strong> 2026.12.12 ~ 2026.12.16</p>
+<p align="center"><strong>개발 기간</strong> 2026.12.12 ~ 2026.12.17</p>
 
 <p align="center"><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/">포트폴리오 상세 페이지</a> | <a href="Docs/06_Validation.md">검증 기록</a> | <a href="Docs/05_Unity_Editor_Tools.md">공용 에디터 도구</a></p>
 
@@ -75,8 +75,8 @@
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#systems">04 핵심 시스템</a></td>
-<td nowrap>프로젝트 연동, AI 작업 배정,<br>검증과 인계, 공용 도구 관리</td>
-<td nowrap><a href="Docs/04_Automation.md">Git 자동화</a><br><a href="Docs/05_Unity_Editor_Tools.md">공용 도구</a><br><a href="Docs/07_Project_Management.md">작업 인계</a><br><a href="Diagrams/README.md#diagram-07">중복 처리</a></td>
+<td nowrap>프로젝트 연동, AI 작업 배정,<br>검증과 인계, 공용 도구와 게임 시스템</td>
+<td nowrap><a href="Docs/04_Automation.md">Git 자동화</a><br><a href="Docs/05_Unity_Editor_Tools.md">공용 도구</a><br><a href="Docs/15_Shared_Game_Systems.md">공용 게임 시스템</a><br><a href="Docs/07_Project_Management.md">작업 인계</a><br><a href="Diagrams/README.md#diagram-07">중복 처리</a></td>
 </tr>
 <tr>
 <td nowrap><a href="https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving">05 개발과 문제 해결</a></td>
@@ -109,6 +109,7 @@
 <tr><td nowrap>독립 QA</td><td>기획서와 실행 기록을 대조해 시작 역할별 완주를 확인. 진행 중 역할 변경은 후속 제안으로 구분</td><td><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review">기획과 구현 교차 검토</a><br><a href="CaseStudies/06_Cross_Review.md">교차 검토 기록</a></td></tr>
 <tr><td nowrap>작업 복원</td><td>이전 대화 없이 남은 QA를 마치고 인계 진행</td><td><a href="CaseStudies/07_Resume.md">복원 전후 상태 비교</a></td></tr>
 <tr><td nowrap>공용 도구 재사용</td><td>새 Unity 프로젝트에서 1.0.0 배치와 1.1.0 설치 및 재설치 확인</td><td><a href="Docs/06_Validation.md">버전별 시험 범위</a></td></tr>
+<tr><td nowrap>게임 기능 재사용</td><td>지역 이동을 직접 구현한 경우와 공용 기능을 쓴 경우 모두 8개 조건 통과</td><td><a href="Docs/06_Validation.md#region-test">지역 이동 비교</a></td></tr>
 <tr><td nowrap>스킬 관리</td><td>개발 프로젝트 8개의 설치 52건이 관리 원본과 일치</td><td><a href="Docs/06_Validation.md">스킬 집계 기준</a></td></tr>
 </tbody></table>
 
@@ -132,6 +133,22 @@
 <tr><td><a href="Docs/05_Unity_Editor_Tools.md#toon">색상과 카툰화<br>일관성 적용</a></td><td>작품의 표현 방향에 맞춰 색상과 재질을 조정합니다. 카툰 표현을 선택한 경우에는 명암이나 외곽선도 비교합니다.</td></tr>
 <tr><td><a href="Docs/05_Unity_Editor_Tools.md#fade">카메라 페이드</a></td><td>카메라와 캐릭터 사이를 가리는 소품을 등록해 가려질 때만 소품이 흐려지도록 설정합니다.</td></tr>
 <tr><td><a href="Docs/05_Unity_Editor_Tools.md#grid">격자 배치</a></td><td>프리팹의 점유 칸과 바닥 기준점을 지정하고 격자에 맞춰 배치하거나 이동하고 회전합니다.</td></tr>
+</tbody></table>
+
+<p><br></p>
+
+## [공용 게임 시스템 개발 사례](Docs/15_Shared_Game_Systems.md)
+
+공용 시스템 42종 중 작품마다 설정을 바꿔 쓸 수 있는 세 가지 사례입니다.
+
+<p><br></p>
+
+<table>
+<thead><tr><th width="365">공용 기능</th><th width="915">작품별로 바꾸는 부분</th></tr></thead>
+<tbody>
+<tr><td><a href="Docs/15_Shared_Game_Systems.md#craft">조리와 제작</a></td><td>재료와 제작 시간을 바꿔 같은 순서로 완성품을 만듭니다.</td></tr>
+<tr><td><a href="Docs/15_Shared_Game_Systems.md#travel">지역 이동과 복귀</a></td><td>목적지와 보상을 바꾸고 이동과 복귀 기능은 그대로 사용합니다.</td></tr>
+<tr><td><a href="Docs/15_Shared_Game_Systems.md#enhance">성장과 강화</a></td><td>레벨별 필요 경험치와 단계별 강화 비용을 정합니다.</td></tr>
 </tbody></table>
 
 <p><br></p>

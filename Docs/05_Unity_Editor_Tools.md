@@ -61,4 +61,4 @@
 
 [프리팹 격자 일괄 등록 검증 기록](https://github.com/mjoon31/ham-pocha/blob/main/Docs/Test/Logs/2026-11-21_grid-registration.md)
 
-[원본 에디터 도구 소개](https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools) | [파이프라인 검증 결과](06_Validation.md) | [전체 목차](../Wiki/Home.md)
+[원본 에디터 도구 소개](https://github.com/mjoon31/ham-pocha/wiki/AI-Editor-Tools) | [공용 게임 시스템](15_Shared_Game_Systems.md) | [파이프라인 검증 결과](06_Validation.md) | [전체 목차](../Wiki/Home.md)

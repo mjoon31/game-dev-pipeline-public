@@ -42,6 +42,7 @@
 
 - [Git 자동화](../Docs/04_Automation.md)
 - [공용 도구](../Docs/05_Unity_Editor_Tools.md)
+- [공용 게임 시스템](../Docs/15_Shared_Game_Systems.md)
 - [외부 SDK 연동 도구 설계](../Docs/10_SDK_Integration.md)
 - [Unity 클라이언트와 백엔드, DB 협업 설계](../Docs/11_Client_Backend_DB.md)
 - [작업 인계](../Docs/07_Project_Management.md)
@@ -77,6 +78,7 @@ OpenAI Academy 교육 과정과 수료 이력
 - **[독립 QA](../CaseStudies/06_Cross_Review.md)** — 시작 역할 선택과 진행 중 변경을 구분해 완료 범위 확정. 기존 기록을 대조한 사례
 - **[작업 복원](../CaseStudies/07_Resume.md)** — 이전 대화 없이 남은 QA를 마치고 인계 진행
 - **[공용 도구 재사용](../Docs/06_Validation.md)** — 새 Unity 프로젝트에서 1.0.0 배치와 1.1.0 설치 및 재설치 확인
+- **[게임 기능 재사용](../Docs/06_Validation.md#region-test)** — 지역 이동과 복귀를 두 방식으로 구현해 같은 8개 조건 확인
 - **[스킬 관리](../Docs/06_Validation.md)** — 개발 프로젝트 8개의 설치 52건이 관리 원본과 일치
 
 ## [공용 에디터 도구 개발 사례](../Docs/05_Unity_Editor_Tools.md)
@@ -88,6 +90,14 @@ OpenAI Academy 교육 과정과 수료 이력
 - **[색상과 카툰화 일관성 적용](../Docs/05_Unity_Editor_Tools.md#toon)** — 작품의 표현 방향에 맞춰 색상과 재질을 조정합니다. 카툰 표현을 선택한 경우에는 명암이나 외곽선도 비교합니다.
 - **[카메라 페이드](../Docs/05_Unity_Editor_Tools.md#fade)** — 카메라와 캐릭터 사이를 가리는 소품을 등록해 가려질 때만 소품이 흐려지도록 설정합니다.
 - **[격자 배치](../Docs/05_Unity_Editor_Tools.md#grid)** — 프리팹의 점유 칸과 바닥 기준점을 지정하고 격자에 맞춰 배치하거나 이동하고 회전합니다.
+
+## [공용 게임 시스템 개발 사례](../Docs/15_Shared_Game_Systems.md)
+
+공용 시스템 42종 중 작품마다 설정을 바꿔 쓸 수 있는 세 가지 사례입니다.
+
+- **[조리와 제작](../Docs/15_Shared_Game_Systems.md#craft)** — 재료와 제작 시간을 바꿔 같은 순서로 완성품을 만듭니다.
+- **[지역 이동과 복귀](../Docs/15_Shared_Game_Systems.md#travel)** — 목적지와 보상을 바꾸고 이동과 복귀 기능은 그대로 사용합니다.
+- **[성장과 강화](../Docs/15_Shared_Game_Systems.md#enhance)** — 레벨별 필요 경험치와 단계별 강화 비용을 정합니다.
 
 ## 작업 양식
 
